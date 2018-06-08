@@ -8,19 +8,18 @@
 
 ## [Lexaloffle Voxatron](https://www.lexaloffle.com/voxatron.php)
 
-Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
+* Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
 
 ## [Lexaloffle Pico-8](https://www.lexaloffle.com/pico-8.php)
 
-Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
+* Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
 
 ## [Marmoset Hexels](https://www.marmoset.co/hexels/)
 
 ## [Calliope Mini](https://calliope.cc/)
 
-Musikschnipsel
+* Musikschnipsel
 
 ## [MakeyMakey](https://makeymakey.com/), [Raspberry Pi](https://www.raspberrypi.org/) und [Sonic-Pi](https://sonic-pi.net/)
 
 * Klanginstallation mit Beethoven-Soundbites
-
