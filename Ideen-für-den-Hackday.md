@@ -1,14 +1,25 @@
 ## [Actionbound](https://de.actionbound.com/)
 
+* Rundgang auf dem Remigiusplatz in Bonn mit Musikschnipseln und Rätseln
+
 ## [ARkit](https://developer.apple.com/arkit/)
+
+* Rundgang auf dem Remigiusplatz in Bonn mit Augmented Reality, Musikschnipseln und Rätseln
 
 ## [Lexaloffle Voxatron](https://www.lexaloffle.com/voxatron.php)
 
+Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
+
 ## [Lexaloffle Pico-8](https://www.lexaloffle.com/pico-8.php)
+
+Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
 
 ## [Marmoset Hexels](https://www.marmoset.co/hexels/)
 
 ## [Calliope Mini](https://calliope.cc/)
 
+Musikschnipsel
+
 ## [Raspberry Pi](https://www.raspberrypi.org/)
 
+???
