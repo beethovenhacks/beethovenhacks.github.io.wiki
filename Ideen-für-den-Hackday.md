@@ -20,6 +20,7 @@ Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon say
 
 Musikschnipsel
 
-## [Raspberry Pi](https://www.raspberrypi.org/)
+## [MakeyMakey](https://makeymakey.com/), [Raspberry Pi](https://www.raspberrypi.org/) und [Sonic-Pi](https://sonic-pi.net/)
 
-???
+* Klanginstallation mit Beethoven-Soundbites
+
