@@ -12,6 +12,7 @@
 
 ## [Lexaloffle Pico-8](https://www.lexaloffle.com/pico-8.php)
 
+* oder alternativ [Tic80](https://tic.computer/), weil [opensource](https://github.com/nesbox/TIC-80), in Javascript programmierbar
 * Kleine Spiele mit Musikschnipseln und Szenerie von der Remigiuskirche: Simon says, Tetris
 
 ## [Marmoset Hexels](https://www.marmoset.co/hexels/)
