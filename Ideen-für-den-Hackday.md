@@ -28,3 +28,4 @@
 * Tutorials & [Bücher zu Sonic PI](http://edutainment-factory.com/SonicPi/)
 * Beispiel ([Youtube](https://www.youtube.com/watch?v=e7YRnczJSas))
 * Beispiel ([Ruby](https://rubyexample.com/snippet/ruby/sonicpi-beethoven-moonlight-sonata-in-c-minorrb_luiscript_ruby))
+* Beispiel ([Muppets](https://www.youtube.com/watch?v=xpcUxwpOQ_A))
