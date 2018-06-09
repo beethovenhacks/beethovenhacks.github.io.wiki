@@ -20,6 +20,7 @@
 ## [Calliope Mini](https://calliope.cc/)
 
 * Musikschnipsel
+* MIDI-Files von [Kunstderfuge](http://www.kunstderfuge.com/beethoven/variae.htm)
 
 ## [MakeyMakey](https://makeymakey.com/), [Raspberry Pi](https://www.raspberrypi.org/) und [Sonic-Pi](https://sonic-pi.net/)
 
